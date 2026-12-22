@@ -15,9 +15,9 @@ In the options page, you can also specify the language of the source and target 
 2. Click the three-dot button on "DeepL selected text" and select Options, or click "DeepL selected text" and click Options.
 
 ## Notes
-Message text is sent to www.deepl.com to perform translation.
+Message text is sent to https://www.deepl.com to perform translation.
 
-For this add-on to work, you need to have either "Accept cookies from sites" enabled, or add an exception for "https://www.deepl.com".
+For this add-on to work, you need to have either "Accept cookies from sites" enabled, or add an exception for `https://www.deepl.com`.
 
 <img width="655" height="382" alt="image" src="https://github.com/user-attachments/assets/e533bd42-cb17-476f-98e6-ac25971ffd91" />
 
@@ -36,8 +36,8 @@ Thunderbird 128+用のこの拡張機能は、コンテキストメニューに�
 
 ## 注記
 
-メッセージ本文は、翻訳を行うために www.deepl.com に送信されます。
+メッセージ本文は、翻訳を行うために https://www.deepl.com に送信されます。
 
-このアドオンを動作させるには、「サイトからのクッキーを受け入れる」を有効にするか、「https://www.deepl.com」を例外として追加する必要があります。
+このアドオンを動作させるには、「サイトからのクッキーを受け入れる」を有効にするか、`https://www.deepl.com` を例外として追加する必要があります。
 
 <img width="661" height="381" alt="image" src="https://github.com/user-attachments/assets/a7298ffc-9a43-4a70-a984-e8cc213eaf30" />
